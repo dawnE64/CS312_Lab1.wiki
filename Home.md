@@ -16,7 +16,9 @@ Process
 
 Repeatedly take the square root of a number that is = 1(mod N).
 
-## Premise
+## Premise (Miller Rabin)
 If something is a prime number, then for all a, 1 <= a < N, doing this a^N-1 and then sequence of taking its square root will always result in either 1 or -1.
 
-If something is a composite, 
+If something is a composite (EVEN CARMICHAEL'S!) at least 3/4 of the possible choices for 'a' will either:
+1. Initial test will != 1 (just as in fermat)
+2. or else the first number after the sequence of 1s will be something other than -1.
