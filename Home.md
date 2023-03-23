@@ -13,3 +13,10 @@ Process
 1. Do a^N-1 like in Fermat's
 2. If answer is either 1 or -1 (mod N) then exponent a^N-1 by 1/2 and repeat. // Note -1 == N-1, AKA in Mod 6, -1 == 5
 3. Else if answer isn't 1 or -1, then it is composite
+
+Repeatedly take the square root of a number that is = 1(mod N).
+
+## Premise
+If something is a prime number, then for all a, 1 <= a < N, doing this a^N-1 and then sequence of taking its square root will always result in either 1 or -1.
+
+If something is a composite, 
